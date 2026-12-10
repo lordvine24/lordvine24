@@ -1,84 +1,114 @@
 <div align="center">
 
-  <!-- 1. Crimson Red Blob Header (Matches your friend's layout in Red) -->
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:1A0505,50:991B1B,100:EF4444&text=Lordvine%20Okoth&fontSize=52&fontColor=ffffff&fontAlignY=45&desc=BBIT%20Student.%20Software%20Developer.%20Problem%20Solver.&descSize=16&descAlignY=68" alt="Header" />
+  <!-- 1. Modern Animated Crimson Hero Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0202,50:991B1B,100:EF4444&height=230&section=header&text=Lordvine%20Okoth&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Mobile%20%E2%80%A2%20Applied%20Machine%20Learning&descSize=18&descAlignY=58" width="100%" alt="Header" />
 
-  <!-- 2. Glowing Red Monospace Typing Line -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=F87171&center=true&vCenter=true&width=550&lines=Full-Stack+%26+Mobile+Developer+%E2%9C%A6;Advancing+into+Machine+Learning+%26+AI+%E2%9C%A6;Transforming+ideas+into+real-world+apps+%E2%9C%A6" alt="Typing SVG" />
+  <!-- 2. Terminal Typing Animation -->
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=EF4444&center=true&vCenter=true&width=650&lines=Building+scalable+web+%26+Flutter+apps+%F0%9F%9A%80;Training+PyTorch+computer+vision+models+%F0%9F%A4%96;BBIT+Developer+%40+DeKUT+%E2%80%A2+Open+to+Collaborate+%E2%9C%A8" alt="Typing SVG" />
+
+  <br/><br/>
+
+  <!-- 3. Dancing Robot + Modern Intro Card -->
+  <table>
+    <tr>
+      <td align="center" width="220">
+        <!-- Animated Dancing Robot -->
+        <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="180" alt="Dancing Robot" />
+      </td>
+      <td align="left">
+        <h3>⚡ About Me</h3>
+        <p>
+          Passionate <b>Business Information Technology (BBIT)</b> student & software engineer turning real-world ideas into clean, production-ready applications.
+        </p>
+        <ul>
+          <li>💻 <b>Full-Stack & Mobile:</b> React, Flask, Node.js, Flutter & Firebase</li>
+          <li>🤖 <b>AI & Computer Vision:</b> Building <b>ChloroScan</b> (maize disease detection) & ML pipelines</li>
+          <li>🌱 <b>Currently Exploring:</b> Deep Learning, Data Mining & Modern Cloud Architecture</li>
+          <li>📫 <b>Reach Me:</b> <a href="mailto:lordvineokoth@gmail.com">lordvineokoth@gmail.com</a></li>
+        </ul>
+      </td>
+    </tr>
+  </table>
 
   <br/>
 
-  <!-- 3. Identity & Connect Badges -->
+  <!-- 4. Social & Portfolio Pill Badges -->
   <p>
-    <img src="https://img.shields.io/badge/LORDVINE24-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    <img src="https://img.shields.io/badge/BBIT-DEKUT-1A0505?style=for-the-badge&labelColor=991B1B" alt="DeKUT" />
-    <a href="mailto:lordvineokoth@gmail.com">
-      <img src="https://img.shields.io/badge/EMAIL-LORDVINEOKOTH%40GMAIL.COM-1A0505?style=for-the-badge&logo=gmail&logoColor=EF4444" alt="Email" />
+    <a href="https://github.com/lordvine24">
+      <img src="https://img.shields.io/badge/GITHUB-LORDVINE24-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
+    <a href="mailto:lordvineokoth@gmail.com">
+      <img src="https://img.shields.io/badge/GMAIL-CONTACT%20ME-180404?style=for-the-badge&logo=gmail&logoColor=EF4444" alt="Email" />
+    </a>
+    <img src="https://img.shields.io/badge/FOCUS-AI%20%26%20FULL--STACK-180404?style=for-the-badge&labelColor=991B1B" alt="Focus" />
   </p>
 
   <br/>
 
-  <!-- 4. Tech Stack Badges (Unified Dark Crimson Theme) -->
-  <h3>🛠️ Tech Stack</h3>
+  <!-- 5. Modern Tech Stack Matrix -->
+  <h3>🛠️ Tech Stack & Arsenal</h3>
 
   <!-- Languages -->
   <p>
-    <img src="https://img.shields.io/badge/PYTHON-1A0505?style=for-the-badge&logo=python&logoColor=F87171" alt="Python" />
-    <img src="https://img.shields.io/badge/JAVASCRIPT-1A0505?style=for-the-badge&logo=javascript&logoColor=FACC15" alt="JavaScript" />
-    <img src="https://img.shields.io/badge/DART-1A0505?style=for-the-badge&logo=dart&logoColor=F87171" alt="Dart" />
-    <img src="https://img.shields.io/badge/JAVA-1A0505?style=for-the-badge&logo=openjdk&logoColor=FB923C" alt="Java" />
-    <img src="https://img.shields.io/badge/C%2B%2B-1A0505?style=for-the-badge&logo=cplusplus&logoColor=F87171" alt="C++" />
-    <img src="https://img.shields.io/badge/VISUAL%20BASIC-1A0505?style=for-the-badge&logo=dotnet&logoColor=F87171" alt="Visual Basic" />
+    <img src="https://img.shields.io/badge/PYTHON-140404?style=for-the-badge&logo=python&logoColor=EF4444" alt="Python" />
+    <img src="https://img.shields.io/badge/JAVASCRIPT-140404?style=for-the-badge&logo=javascript&logoColor=FACC15" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/DART-140404?style=for-the-badge&logo=dart&logoColor=EF4444" alt="Dart" />
+    <img src="https://img.shields.io/badge/JAVA-140404?style=for-the-badge&logo=openjdk&logoColor=FB923C" alt="Java" />
+    <img src="https://img.shields.io/badge/C%2B%2B-140404?style=for-the-badge&logo=cplusplus&logoColor=EF4444" alt="C++" />
+    <img src="https://img.shields.io/badge/VISUAL%20BASIC-140404?style=for-the-badge&logo=dotnet&logoColor=EF4444" alt="Visual Basic" />
   </p>
 
-  <!-- Frontend & Mobile -->
+  <!-- Frameworks & UI -->
   <p>
-    <img src="https://img.shields.io/badge/FLUTTER-1A0505?style=for-the-badge&logo=flutter&logoColor=F87171" alt="Flutter" />
-    <img src="https://img.shields.io/badge/REACT-1A0505?style=for-the-badge&logo=react&logoColor=F87171" alt="React" />
-    <img src="https://img.shields.io/badge/TAILWIND%20CSS-1A0505?style=for-the-badge&logo=tailwindcss&logoColor=F87171" alt="Tailwind CSS" />
-    <img src="https://img.shields.io/badge/HTML5-1A0505?style=for-the-badge&logo=html5&logoColor=FB923C" alt="HTML5" />
-    <img src="https://img.shields.io/badge/CSS3-1A0505?style=for-the-badge&logo=css3&logoColor=F87171" alt="CSS3" />
+    <img src="https://img.shields.io/badge/FLUTTER-140404?style=for-the-badge&logo=flutter&logoColor=EF4444" alt="Flutter" />
+    <img src="https://img.shields.io/badge/REACT-140404?style=for-the-badge&logo=react&logoColor=EF4444" alt="React" />
+    <img src="https://img.shields.io/badge/FLASK-140404?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+    <img src="https://img.shields.io/badge/NODE.JS-140404?style=for-the-badge&logo=nodedotjs&logoColor=4ADE80" alt="Node.js" />
+    <img src="https://img.shields.io/badge/TAILWIND%20CSS-140404?style=for-the-badge&logo=tailwindcss&logoColor=EF4444" alt="Tailwind CSS" />
+    <img src="https://img.shields.io/badge/HTML5-140404?style=for-the-badge&logo=html5&logoColor=FB923C" alt="HTML5" />
+    <img src="https://img.shields.io/badge/CSS3-140404?style=for-the-badge&logo=css3&logoColor=EF4444" alt="CSS3" />
   </p>
 
-  <!-- Backend, Databases & Tools -->
+  <!-- Data, Cloud & Dev Tools -->
   <p>
-    <img src="https://img.shields.io/badge/FLASK-1A0505?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-    <img src="https://img.shields.io/badge/NODE.JS-1A0505?style=for-the-badge&logo=nodedotjs&logoColor=4ADE80" alt="Node.js" />
-    <img src="https://img.shields.io/badge/MYSQL-1A0505?style=for-the-badge&logo=mysql&logoColor=F87171" alt="MySQL" />
-    <img src="https://img.shields.io/badge/FIREBASE-1A0505?style=for-the-badge&logo=firebase&logoColor=FACC15" alt="Firebase" />
-    <img src="https://img.shields.io/badge/GIT-1A0505?style=for-the-badge&logo=git&logoColor=FB923C" alt="Git" />
-    <img src="https://img.shields.io/badge/GITHUB-1A0505?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    <img src="https://img.shields.io/badge/VS%20CODE-1A0505?style=for-the-badge&logo=visualstudiocode&logoColor=F87171" alt="VS Code" />
-    <img src="https://img.shields.io/badge/REST%20APIS-1A0505?style=for-the-badge&logo=fastapi&logoColor=4ADE80" alt="REST APIs" />
+    <img src="https://img.shields.io/badge/PYTORCH-140404?style=for-the-badge&logo=pytorch&logoColor=EF4444" alt="PyTorch" />
+    <img src="https://img.shields.io/badge/MYSQL-140404?style=for-the-badge&logo=mysql&logoColor=EF4444" alt="MySQL" />
+    <img src="https://img.shields.io/badge/FIREBASE-140404?style=for-the-badge&logo=firebase&logoColor=FACC15" alt="Firebase" />
+    <img src="https://img.shields.io/badge/GIT-140404?style=for-the-badge&logo=git&logoColor=FB923C" alt="Git" />
+    <img src="https://img.shields.io/badge/GITHUB-140404?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/VS%20CODE-140404?style=for-the-badge&logo=visualstudiocode&logoColor=EF4444" alt="VS Code" />
+    <img src="https://img.shields.io/badge/REST%20APIS-140404?style=for-the-badge&logo=fastapi&logoColor=4ADE80" alt="REST APIs" />
   </p>
 
   <br/>
 
-  <!-- 5. Currently Learning & Interests -->
-  <h3>🌱 Currently Learning & 🎯 Interests</h3>
+  <!-- 6. Live GitHub Analytics Dashboard -->
+  <h3>📊 GitHub Telemetry</h3>
   <p>
-    <img src="https://img.shields.io/badge/Machine%20Learning-2B0909?style=flat-square&logo=pytorch&logoColor=F87171" alt="ML" />
-    <img src="https://img.shields.io/badge/Artificial%20Intelligence-2B0909?style=flat-square&logo=openai&logoColor=F87171" alt="AI" />
-    <img src="https://img.shields.io/badge/Data%20Mining-2B0909?style=flat-square&logo=databricks&logoColor=F87171" alt="Data Mining" />
-    <img src="https://img.shields.io/badge/Advanced%20Flutter-2B0909?style=flat-square&logo=flutter&logoColor=F87171" alt="Advanced Flutter" />
-    <img src="https://img.shields.io/badge/Modern%20Full--Stack-2B0909?style=flat-square&logo=react&logoColor=F87171" alt="Full Stack" />
-    <img src="https://img.shields.io/badge/Open%20Source-2B0909?style=flat-square&logo=opensourceinitiative&logoColor=4ADE80" alt="Open Source" />
-    <img src="https://img.shields.io/badge/UI%2FUX%20Design-2B0909?style=flat-square&logo=figma&logoColor=F87171" alt="UI/UX" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=lordvine24&show_icons=true&bg_color=140404&title_color=EF4444&icon_color=F87171&text_color=FEE2E2&hide_border=true" alt="GitHub Stats" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lordvine24&layout=compact&bg_color=140404&title_color=EF4444&text_color=FEE2E2&hide_border=true" alt="Top Languages" />
+  </p>
+
+  <p>
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=lordvine24&background=140404&ring=EF4444&fire=F87171&currStreakLabel=EF4444&sideLabels=FEE2E2&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FCA5A5&hide_border=true" alt="GitHub Streak" />
+  </p>
+
+  <!-- 7. Live Crimson Contribution Activity Graph -->
+  <p>
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=lordvine24&bg_color=140404&color=FCA5A5&line=EF4444&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
   </p>
 
   <br/>
 
-  <!-- 6. Live GitHub Stats (Crimson Red Theme) -->
+  <!-- 8. Dancing Robot Squad Footer -->
   <p>
-    <img height="160" src="https://github-readme-stats.vercel.app/api?username=lordvine24&show_icons=true&bg_color=1A0505&title_color=EF4444&icon_color=F87171&text_color=FEE2E2&hide_border=true" alt="GitHub Stats" />
-    <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lordvine24&layout=compact&bg_color=1A0505&title_color=EF4444&text_color=FEE2E2&hide_border=true" alt="Top Languages" />
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW50b2R6eW5wNnB4bHh4Z2V6Z2V6Z2V6Z2V6Z2V6Z2V6Z2V6Z2V6JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1z/3o7abB06u9bNzA8lu8/giphy.gif" width="90" alt="Dancing Bot Left" />
+    &nbsp;&nbsp;&nbsp;
+    <i><b>"Code. Learn. Build. Repeat."</b></i> 🚀
+    &nbsp;&nbsp;&nbsp;
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW50b2R6eW5wNnB4bHh4Z2V6Z2V6Z2V6Z2V6Z2V6Z2V6Z2V6Z2V6JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1z/3o7abB06u9bNzA8lu8/giphy.gif" width="90" alt="Dancing Bot Right" />
   </p>
 
-  <br/>
-
-  <!-- 7. Tagline & Crimson Wave Footer -->
-  <p><i>"Code. Learn. Build. Repeat."</i> 🚀</p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:1A0505,50:991B1B,100:EF4444&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0202,50:991B1B,100:EF4444&height=110&section=footer" width="100%" alt="Footer" />
 
 </div>
