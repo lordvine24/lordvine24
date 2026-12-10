@@ -1,10 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f2027,50:2c5364,100:00d4ff&text=Lordvine%20Okoth&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Mobile%20%E2%80%A2%20Applied%20AI&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f2027,50:2c5364,100:00d4ff&text=Lordvine%20Okoth&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Mobile%20%E2%80%A2%20Applied%20AI&descAlignY=58&descSize=20&animation=twinkling" width="100%" alt="header" />
 
 <a href="https://github.com/lordvine24">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Lordvine+Okoth;Building+solutions+through+code;Turning+ideas+into+reality;Based+in+Nyeri%2C+Kenya+%F0%9F%87%B0%F0%9F%87%AA" alt="Typing SVG" />
 </a>
+
+<br/>
+
+<!-- dancing animation -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=34&duration=800&pause=100&color=8A2BE2&center=true&vCenter=true&width=500&height=60&repeat=true&lines=%F0%9F%95%BA+%F0%9F%8E%B5+%F0%9F%92%83+%F0%9F%8E%B6;%F0%9F%92%83+%F0%9F%8E%B6+%F0%9F%95%BA+%F0%9F%8E%B5;%F0%9F%95%BA+%F0%9F%8E%B6+%F0%9F%92%83+%F0%9F%8E%B5;%F0%9F%92%83+%F0%9F%8E%B5+%F0%9F%95%BA+%F0%9F%8E%B6" alt="dancing" />
 
 <br/>
 
@@ -15,8 +20,8 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=lordvine24&label=Profile%20Views&color=00d4ff&style=flat-square" alt="views" />
 <img src="https://img.shields.io/github/followers/lordvine24?label=Followers&style=flat-square&color=2c5364&logo=github" alt="followers" />
+<img src="https://img.shields.io/badge/Location-Nyeri%2C%20Kenya-00d4ff?style=flat-square" alt="location" />
 
 </div>
 
@@ -54,36 +59,54 @@ const lordvine = {
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=lordvine24&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&rank_icon=github" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lordvine24&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" />
-
-</div>
-
----
-
 ## 🚀 Featured Projects
 
-<div align="center">
+<table align="center">
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/lordvine24/MAIZE-LEAF-DISEASE-DETECTIION">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lordvine24&repo=MAIZE-LEAF-DISEASE-DETECTIION&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
-<a href="https://github.com/FaithMutua-code/larpre-digital-atelier">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=FaithMutua-code&repo=larpre-digital-atelier&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
-<br/>
-<a href="https://github.com/lordvine24/Delicacies-">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lordvine24&repo=Delicacies-&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
-<a href="https://github.com/DEKUSDA/DeKUSDA-Website-Project">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DEKUSDA&repo=DeKUSDA-Website-Project&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
+### 🌽 [Maize Leaf Disease Detection](https://github.com/lordvine24/MAIZE-LEAF-DISEASE-DETECTIION)
+AI-powered detection of maize leaf diseases to help farmers act early.
 
-</div>
+![Language](https://img.shields.io/github/languages/top/lordvine24/MAIZE-LEAF-DISEASE-DETECTIION?style=flat-square&color=00d4ff)
+![Stars](https://img.shields.io/github/stars/lordvine24/MAIZE-LEAF-DISEASE-DETECTIION?style=flat-square&color=2c5364)
+![AI](https://img.shields.io/badge/Applied-AI-8a2be2?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎨 [Larpre Digital Atelier](https://github.com/FaithMutua-code/larpre-digital-atelier)
+A modern digital atelier website, built as a team project.
+
+![Language](https://img.shields.io/github/languages/top/FaithMutua-code/larpre-digital-atelier?style=flat-square&color=00d4ff)
+![Stars](https://img.shields.io/github/stars/FaithMutua-code/larpre-digital-atelier?style=flat-square&color=2c5364)
+![Web](https://img.shields.io/badge/Full--Stack-Web-8a2be2?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🍰 [Delicacies](https://github.com/lordvine24/Delicacies-)
+A delicacies app/site showcasing and ordering tasty treats.
+
+![Language](https://img.shields.io/github/languages/top/lordvine24/Delicacies-?style=flat-square&color=00d4ff)
+![Stars](https://img.shields.io/github/stars/lordvine24/Delicacies-?style=flat-square&color=2c5364)
+![App](https://img.shields.io/badge/Mobile%20%2F%20Web-8a2be2?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 [DeKUSDA Website](https://github.com/DEKUSDA/DeKUSDA-Website-Project)
+Official website project for the DeKUSDA community.
+
+![Language](https://img.shields.io/github/languages/top/DEKUSDA/DeKUSDA-Website-Project?style=flat-square&color=00d4ff)
+![Stars](https://img.shields.io/github/stars/DEKUSDA/DeKUSDA-Website-Project?style=flat-square&color=2c5364)
+![Web](https://img.shields.io/badge/Web-Development-8a2be2?style=flat-square)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -92,10 +115,6 @@ const lordvine = {
 <div align="center">
 
 <img src="https://ghchart.rshah.org/00d4ff/lordvine24" width="100%" alt="lordvine24 contribution chart" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=lordvine24&theme=tokyonight&hide_border=true&background=0d1117" alt="streak" />
 
 </div>
 
