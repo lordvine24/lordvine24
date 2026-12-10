@@ -61,10 +61,6 @@ const lordvine = {
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=lordvine24&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&rank_icon=github" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lordvine24&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" />
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=lordvine24&theme=tokyonight&hide_border=true&background=0d1117" />
-
 </div>
 
 ---
@@ -73,19 +69,18 @@ const lordvine = {
 
 <div align="center">
 
-<!-- Replace REPO-NAME-1 ... REPO-NAME-4 with your real repository names -->
-<a href="https://github.com/lordvine24/REPO-NAME-1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lordvine24&repo=REPO-NAME-1&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<a href="https://github.com/lordvine24/MAIZE-LEAF-DISEASE-DETECTIION">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lordvine24&repo=MAIZE-LEAF-DISEASE-DETECTIION&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 </a>
-<a href="https://github.com/lordvine24/REPO-NAME-2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lordvine24&repo=REPO-NAME-2&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<a href="https://github.com/FaithMutua-code/larpre-digital-atelier">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=FaithMutua-code&repo=larpre-digital-atelier&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 </a>
 <br/>
-<a href="https://github.com/lordvine24/REPO-NAME-3">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lordvine24&repo=REPO-NAME-3&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<a href="https://github.com/lordvine24/Delicacies-">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lordvine24&repo=Delicacies-&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 </a>
-<a href="https://github.com/lordvine24/REPO-NAME-4">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lordvine24&repo=REPO-NAME-4&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<a href="https://github.com/DEKUSDA/DeKUSDA-Website-Project">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DEKUSDA&repo=DeKUSDA-Website-Project&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 </a>
 
 </div>
@@ -96,7 +91,11 @@ const lordvine = {
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lordvine24&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00d4ff&line=2c5364&point=ffffff" width="100%" />
+<img src="https://ghchart.rshah.org/00d4ff/lordvine24" width="100%" alt="lordvine24 contribution chart" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=lordvine24&theme=tokyonight&hide_border=true&background=0d1117" alt="streak" />
 
 </div>
 
