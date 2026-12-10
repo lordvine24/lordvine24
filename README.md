@@ -1,66 +1,115 @@
 <div align="center">
 
-  <!-- 1. Multi-Color Cyberpunk Hero Header -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF4444,50:8B5CF6,100:06B6D4&height=230&section=header&text=LORDVINE24&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Mobile%20%E2%80%A2%20Applied%20AI&descSize=18&descAlignY=58" width="100%" alt="LORDVINE24 Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f2027,50:2c5364,100:00d4ff&text=Lordvine%20Okoth&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Mobile%20%E2%80%A2%20Applied%20AI&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="header" />
 
-  <!-- 2. Terminal Typing Line -->
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Code.+Learn.+Build.+Repeat.+%E2%9C%A6;Full-Stack+%26+Flutter+Mobile+Engineer+%E2%9C%A6;PyTorch+%26+Computer+Vision+Builder+%E2%9C%A6" alt="Typing SVG" />
+<a href="https://github.com/lordvine24">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Lordvine+Okoth;Building+solutions+through+code;Turning+ideas+into+reality;Based+in+Nyeri%2C+Kenya+%F0%9F%87%B0%F0%9F%87%AA" alt="Typing SVG" />
+</a>
 
-  <br/>
+<br/>
 
-  <!-- 3. Vibrant Connect Pills -->
-  <p>
-    <a href="https://github.com/lordvine24">
-      <img src="https://img.shields.io/badge/GITHUB-LORDVINE24-EF4444?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-    <img src="https://img.shields.io/badge/BBIT-DEKUT-8B5CF6?style=for-the-badge&labelColor=1E1B4B" alt="BBIT" />
-    <a href="mailto:lordvineokoth@gmail.com">
-      <img src="https://img.shields.io/badge/EMAIL-CONTACT-06B6D4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-  </p>
+<a href="https://folio-obtwisztk-lordvines-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=vercel&logoColor=black" /></a>
+<a href="https://www.linkedin.com/in/lordvine-okoth-807500365"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:lordvineokoth@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/lordvine24"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-  <br/>
+<br/><br/>
 
-  <!-- 4. Glossy App-Icon Tech Stack -->
-  <h3>⚡ Tech Stack & Arsenal</h3>
-  <p>
-    <img src="https://skillicons.dev/icons?i=py,js,dart,java,cpp,dotnet,flutter,react,flask&perline=9" alt="Languages & Frameworks" />
-    <br/>
-    <img src="https://skillicons.dev/icons?i=nodejs,tailwind,html,css,pytorch,mysql,firebase,git,vscode&perline=9" alt="Backend, AI & Tools" />
-  </p>
-
-  <br/>
-
-  <!-- 5. Reliable Streak Stats & GitHub Trophies -->
-  <h3>📊 GitHub Telemetry & Achievements</h3>
-
-  <p>
-    <img src="https://streak-stats.demolab.com?user=lordvine24&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  </p>
-
-  <p>
-    <img src="https://github-profile-trophy.vercel.app/?username=lordvine24&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
-  </p>
-
-  <br/>
-
-  <!-- 6. Self-Hosted Animated Contribution Graph (Generated via Step 2 below — 100% Uptime) -->
-  <h3>🐍 Contribution Activity Graph</h3>
-  <p>
-    <img src="https://raw.githubusercontent.com/lordvine24/lordvine24/output/github-contribution-grid-snake-dark.svg" width="95%" alt="Contribution Graph" />
-  </p>
-
-  <br/>
-
-  <!-- 7. Animated Dancing Robots & Multi-Color Wave Footer -->
-  <p>
-    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="60" alt="Robot Left" />
-    &nbsp;&nbsp;&nbsp;
-    <img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/robots/dancing-robot.gif" width="90" alt="Dancing Robot" />
-    &nbsp;&nbsp;&nbsp;
-    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="60" alt="Robot Right" />
-  </p>
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF4444,50:8B5CF6,100:06B6D4&height=110&section=footer" width="100%" alt="Footer" />
+<img src="https://komarev.com/ghpvc/?username=lordvine24&label=Profile%20Views&color=00d4ff&style=flat-square" alt="views" />
+<img src="https://img.shields.io/github/followers/lordvine24?label=Followers&style=flat-square&color=2c5364&logo=github" alt="followers" />
 
 </div>
+
+---
+
+## 👨‍💻 About Me
+
+```js
+const lordvine = {
+  name: "Lordvine Okoth",
+  location: "Nyeri, Kenya 🇰🇪",
+  role: "Student & Developer",
+  focus: ["Full-Stack Web", "Mobile Apps", "Applied AI"],
+  currentlyLearning: ["Machine Learning", "System Design", "Cloud"],
+  funFact: "I turn caffeine into code ☕ → 💻",
+};
+```
+
+- 🔭 Building full-stack and mobile products that solve real problems
+- 🤖 Exploring how AI can be applied to everyday tools
+- 🌱 Always learning, always shipping
+- 📫 Open to collaborations, internships and cool side projects
+
+---
+
+## ⚡ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,js,ts,dart,java,cpp,dotnet&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=flutter,react,nodejs,tailwind,html,css&theme=dark" /><br/>
+<img src="https://skillicons.dev/icons?i=mysql,firebase,git,github,vscode,vercel&theme=dark" />
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=lordvine24&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&rank_icon=github" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lordvine24&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=lordvine24&theme=tokyonight&hide_border=true&background=0d1117" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<!-- Replace REPO-NAME-1 ... REPO-NAME-4 with your real repository names -->
+<a href="https://github.com/lordvine24/REPO-NAME-1">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lordvine24&repo=REPO-NAME-1&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+</a>
+<a href="https://github.com/lordvine24/REPO-NAME-2">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lordvine24&repo=REPO-NAME-2&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+</a>
+<br/>
+<a href="https://github.com/lordvine24/REPO-NAME-3">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lordvine24&repo=REPO-NAME-3&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+</a>
+<a href="https://github.com/lordvine24/REPO-NAME-4">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=lordvine24&repo=REPO-NAME-4&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+</a>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=lordvine24&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00d4ff&line=2c5364&point=ffffff" width="100%" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+**Got an idea or project in mind? Let's build something great together.**
+
+<a href="mailto:lordvineokoth@gmail.com"><img src="https://img.shields.io/badge/Say%20Hello-00D4FF?style=for-the-badge&logo=gmail&logoColor=black" /></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00d4ff,50:2c5364,100:0f2027&section=footer" width="100%" alt="footer" />
